@@ -1,8 +1,8 @@
 # Tabserve Reverse Proxy
 
-This [Cloudflare Worker](https://workers.cloudflare.com/) was the reverse proxy for [Tabserve](https://enzom.dev/a/tabserve/). Tabserve used web workers in your browser to route public HTTPS requests to a local server such as `http://localhost:1234`.
+This [Cloudflare Worker](https://workers.cloudflare.com/) was the reverse proxy for [Tabserve](https://enzom.dev/#tabserve). Tabserve used web workers in your browser to route public HTTPS requests to a local server such as `http://localhost:1234`.
 
-The [Tabserve archive](https://enzom.dev/a/tabserve/) contains a [video demonstration](https://www.youtube.com/watch?v=YJjjPsgm5Js&t=191s). The original domain is no longer under my control. The setup instructions below are for historical reference.
+Watch the [video demonstration](https://www.youtube.com/watch?v=YJjjPsgm5Js&t=191s). I no longer own the original domain (tabserve.dev). The setup instructions below are for historical reference.
 
 
 ## Deploy this worker to your Cloudflare account.
